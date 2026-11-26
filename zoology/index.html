@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Funny Memories - The Hall of Legendary Moments! 😂</title>
+  
+  <!-- Primary Meta Tags -->
+  <meta name="description" content="প্রাণিবিদ্যা মাস্টার্স ব্যাচের হাসির কারখানা! ক্লাসরুমের পাগলামি, পরীক্ষার হলের মহাযুদ্ধ আর মেসেঞ্জারের লেজেন্ডারি চ্যাট মেমোরিজ!">
+  <meta name="theme-color" content="#ff477e">
+
+  <!-- Favicon Emoji -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>😂</text></svg>">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Background Decorative Elements -->
+  <div class="bg-decorations" aria-hidden="true">
+    <span class="floating-icon" style="top: 8%; left: 5%;">😂</span>
+    <span class="floating-icon" style="top: 22%; right: 7%; animation-delay: 1.5s;">🪑</span>
+    <span class="floating-icon" style="top: 45%; left: 8%; animation-delay: 2.2s;">📸</span>
+    <span class="floating-icon" style="top: 65%; right: 6%; animation-delay: 0.8s;">💀</span>
+    <span class="floating-icon" style="top: 85%; left: 12%; animation-delay: 3s;">🐟</span>
+    <span class="floating-icon" style="top: 92%; right: 15%; animation-delay: 2s;">🔥</span>
+  </div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Top Announcement Bar (Easter Egg on Jobayel's Link) -->
+  <div class="announcement-bar">
+    <span>📢 <strong>ব্রেকিং নিউজ:</strong> অবশেষে সাব্বির আর ফাতেমার তাগিদে জোবায়ের লিংক বানিয়ে দিল! 'Coming Soon' এর সমাপ্তি! 🚀</span>
+  </div>
+
+  <!-- Main Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-badge">😂</span>
+        <div class="logo-text">
+          <span class="logo-title">Funny Memories</span>
+          <span class="logo-subtitle">প্রাণিবিদ্যা মাস্টার্স পাগলামি পরিষদ</span>
+        </div>
+      </a>
+
+      <!-- Desktop & Mobile Nav Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">হোম</a></li>
+        <li><a href="#gallery" class="nav-link">হাসির গ্যালারি</a></li>
+        <li><a href="#chats" class="nav-link">মেসেঞ্জার চ্যাট</a></li>
+        <li><a href="#exam" class="nav-link">পরীক্ষার হল কমেডি</a></li>
+        <li><a href="#legendary" class="nav-link">লেজেন্ডারি মুহূর্ত</a></li>
+        <li><a href="#fun-features" class="nav-link">ফান জোন</a></li>
+        <li><a href="#about" class="nav-link">আমাদের কথা</a></li>
+      </ul>
+
+      <!-- Action Buttons: Sound & Theme Toggle -->
+      <div class="nav-actions">
+        <button id="sound-toggle" class="btn btn-sm btn-ghost" type="button" title="সাউন্ড অন/অফ করুন">
+          🔇 মিউট
+        </button>
+        <button id="theme-toggle" class="btn btn-sm btn-secondary" type="button" title="ডার্ক/লাইট থিম পরিবর্তন করুন">
+          🌙 ডার্ক মোড
+        </button>
+        <button id="mobile-toggle" class="mobile-toggle" type="button" aria-label="মেনু খুলুন">
+          ☰
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <header class="hero-section" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span>🏛️ The Hall of Legendary Moments!</span>
+        </div>
+        <h1 class="hero-title">
+          Welcome to the <span class="highlight">Museum of Our Paglami!</span> 😂
+        </h1>
+        <p class="hero-subtitle">
+          "পড়াশোনা করতে এসে কত কী যে করে ফেলেছি!"
+        </p>
+        <p style="color:var(--text-muted);font-size:1.1rem;line-height:1.6;">
+          পরীক্ষার হলে সিলিং ফ্যান গোনা থেকে শুরু করে মাঝরাতে গ্রুপ চ্যাটে বিয়ে নিয়ে ফিলোসফিক্যাল গবেষণা—প্রাণিবিদ্যা মাস্টার্স ব্যাচের আসল রূপ এখন উন্মুক্ত!
+        </p>
+
+        <div class="hero-actions">
+          <a href="#gallery" class="btn btn-primary" onclick="soundEngine.playPop()">
+            🚀 Enter the Comedy Zone
+          </a>
+          <button id="hero-surprise-btn" class="btn btn-secondary" type="button">
+            🎲 Show Me Something Funny
+          </button>
+        </div>
+
+        <div class="hero-badges">
+          <div class="hero-chip"><span>📸</span> ১৭টি আসল ফটো ও চ্যাট</div>
+          <div class="hero-chip"><span>🪑</span> ১টি ঐতিহাসিক কাঠের চেয়ার</div>
+          <div class="hero-chip"><span>💯</span> ১০০% নিখাদ হাসির গ্যারান্টি</div>
+        </div>
+      </div>
+
+      <!-- Hero Collage from Actual Images -->
+      <div class="hero-collage">
+        <div class="collage-card card-pos-1" onclick="openLightboxById('photo-321')">
+          <span class="collage-sticker">👑 সেলফি কিং</span>
+          <img src="image/6071015433898235321.jpg" alt="ক্লাসরুমে সেলফি">
+        </div>
+        <div class="collage-card card-pos-2" onclick="openLightboxById('chat-328')">
+          <span class="collage-sticker" style="background:#06d6a0;color:#1f2421;">🪑 লিংক কই?</span>
+          <img src="image/6071015433898235328.jpg" alt="লিংক কই চ্যাট">
+        </div>
+        <div class="collage-card card-pos-3" onclick="openLightboxById('photo-323')">
+          <span class="collage-sticker" style="background:#ffb703;color:#1f2421;">💀 হিসাব শেষ</span>
+          <img src="image/6071015433898235323.jpg" alt="পরীক্ষার হলে নীরব চিন্তা">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       TOOLBAR & LAUGH COUNTER
+       ========================================================================== -->
+  <section class="container" style="margin-top: 1rem;">
+    <div class="comedy-toolbar">
+      <!-- Filter Tabs -->
+      <div class="toolbar-filters">
+        <button class="filter-btn active" data-filter="all">
+          <span>🌟</span> সব পাগলামি
+        </button>
+        <button class="filter-btn" data-filter="photo">
+          <span>📷</span> হাসির ছবি
+        </button>
+        <button class="filter-btn" data-filter="chat">
+          <span>💬</span> চ্যাট স্ক্রিনশট
+        </button>
+        <button class="filter-btn" data-filter="exam">
+          <span>📝</span> পরীক্ষার হল
+        </button>
+        <button class="filter-btn" data-filter="legendary">
+          <span>👑</span> লেজেন্ডারি
+        </button>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="toolbar-actions">
+        <button id="shuffle-gallery-btn" class="btn btn-sm btn-ghost" type="button" title="ছবিগুলোর অবস্থান ওলটপালট করুন">
+          🔀 গ্যালারি শাফল
+        </button>
+        
+        <!-- Interactive Laugh Counter -->
+        <div class="laugh-counter-box" id="laugh-counter-btn" title="ক্লিক করে হাসি যোগ করুন!">
+          <span class="laugh-icon">😂</span>
+          <div class="laugh-text">
+            <span class="laugh-label">হাসির মিটার (ক্লিক করুন)</span>
+            <span class="laugh-count" id="laugh-counter-num">১২,৪৮০</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MAIN FUNNY PHOTO & MEMORIES GALLERY
+       ========================================================================== -->
+  <main class="container" id="gallery" style="margin-bottom: 5rem;">
+    <div class="section-header">
+      <span class="section-tag">🤣 The Hall of Fame</span>
+      <h2 class="section-title">হাসির মহাকাব্য ও অবিস্মরণীয় মুহূর্ত</h2>
+      <p class="section-desc">
+        প্রতিটি ছবির পেছনের আসল ঘটনা এবং আমাদের প্রাণিবিদ্যা মাস্টার্স ব্যাচের উন্মাদনার জীবন্ত দলিল!
+      </p>
+    </div>
+
+    <!-- Gallery Grid (Populated dynamically from MEMORIES_DATA) -->
+    <div class="gallery-grid" id="gallery-grid">
+      <!-- Cards rendered via JavaScript -->
+    </div>
+  </main>
+
+  <!-- ==========================================================================
+       MESSENGER CHAT SECTION
+       ========================================================================== -->
+  <section class="chat-section" id="chats">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" style="background:rgba(17,138,178,0.2);color:var(--accent-blue);">💬 Messenger Diaries</span>
+        <h2 class="section-title">প্রাণিবিদ্যা মাস্টার্স: চ্যাট হিস্ট্রির সেরা মুক্তা</h2>
+        <p class="section-desc">
+          "যেখানে যুক্তি শেষ, সেখানে আমাদের বন্ধুত্ব শুরু!" পরীক্ষার আগের রাতে ও দিনের বেলায় মেসেঞ্জার গ্রুপের অবিস্মরণীয় কথপোকথন।
+        </p>
+      </div>
+
+      <div class="chat-mock-container">
+        <!-- Highlight 1: The Coming Soon Saga -->
+        <div class="chat-card">
+          <div class="chat-window-header">
+            <div class="chat-avatar-info">
+              <div class="chat-avatar-circle">🐟</div>
+              <div>
+                <div class="chat-group-name">প্রাণিবিদ্যা মাস্টার্স...</div>
+                <div class="chat-status">সদস্যরা সবাই আড্ডায় ব্যস্ত</div>
+              </div>
+            </div>
+            <span>⋮</span>
+          </div>
+          <div class="chat-screenshot-holder" onclick="openLightboxById('chat-328')">
+            <img src="image/6071015433898235328.jpg" alt="লিংক কই ও চেয়ার চ্যাট">
+          </div>
+          <div class="chat-commentary">
+            <h3 style="color:var(--primary);font-size:1.25rem;">The Legendary 'Coming Soon' Saga! 🪑</h3>
+            <p style="font-weight:700;color:var(--text-main);">সাব্বির: "@Md. Jobayel Sarker link koi", ফাতেমা: 🪑, জোবায়ের: "Coming soon 😆"</p>
+            <p style="color:var(--text-muted);font-size:0.95rem;">
+              ফাতেমার পাঠানো কাঠের চেয়ারটি আজ বাংলা সাহিত্যের পাশাপাশি আমাদের ব্যাচের অফিশিয়াল লোগো হিসেবে গণ্য হচ্ছে!
+            </p>
+            <button class="btn btn-sm btn-ghost" onclick="openLightboxById('chat-328')" style="align-self:flex-start;">
+              🔍 বিস্তারিত ও কমেন্ট
+            </button>
+          </div>
+        </div>
+
+        <!-- Highlight 2: Exam Mood vs Study Mood -->
+        <div class="chat-card">
+          <div class="chat-window-header">
+            <div class="chat-avatar-info">
+              <div class="chat-avatar-circle" style="background:#ff477e;color:#fff;">📚</div>
+              <div>
+                <div class="chat-group-name">প্রাণিবিদ্যা মাস্টার্স...</div>
+                <div class="chat-status">পরীক্ষার মুড অন</div>
+              </div>
+            </div>
+            <span>⋮</span>
+          </div>
+          <div class="chat-screenshot-holder" onclick="openLightboxById('chat-330')">
+            <img src="image/6071015433898235330.jpg" alt="এক্সাম দেওয়ার মুড চ্যাট">
+          </div>
+          <div class="chat-commentary">
+            <h3 style="color:var(--primary);font-size:1.25rem;">মুড আছে কিন্তু পড়ার মুড নাই! 🧠</h3>
+            <p style="font-weight:700;color:var(--text-main);">"Xm deyar mood ase but porar mood nai 😆" ও মোল্লাহর অমর প্রশ্ন: "Exzam na dile kono problem hobe?"</p>
+            <p style="color:var(--text-muted);font-size:0.95rem;">
+              পরীক্ষার ১২ ঘন্টা আগে এমন আত্মঘাতী ও দার্শনিক উপলব্ধি শুধু আমাদের ব্যাচেই দেখা সম্ভব!
+            </p>
+            <button class="btn btn-sm btn-ghost" onclick="openLightboxById('chat-330')" style="align-self:flex-start;">
+              🔍 বিস্তারিত ও কমেন্ট
+            </button>
+          </div>
+        </div>
+
+        <!-- Highlight 3: Advice to Men & Delhi Ka Laddu -->
+        <div class="chat-card">
+          <div class="chat-window-header">
+            <div class="chat-avatar-info">
+              <div class="chat-avatar-circle" style="background:#ffb703;color:#1f2421;">🥮</div>
+              <div>
+                <div class="chat-group-name">প্রাণিবিদ্যা মাস্টার্স...</div>
+                <div class="chat-status">দিল্লির লাড্ডু সমিতি</div>
+              </div>
+            </div>
+            <span>⋮</span>
+          </div>
+          <div class="chat-screenshot-holder" onclick="openLightboxById('chat-340')">
+            <img src="image/6071015433898235340.jpg" alt="দিল্লির লাড্ডু চ্যাট">
+          </div>
+          <div class="chat-commentary">
+            <h3 style="color:var(--primary);font-size:1.25rem;">পুরুষদের উদ্দেশ্যে মহাজ্ঞানী উপদেশ! 🥮</h3>
+            <p style="font-weight:700;color:var(--text-main);">"তবে পুরুষদের উদ্দেশ্যে একটা উপদেশ: বিয়ে না করায় ভালো। হাড়ে হাড়ে বুঝতে পারতেছি!"</p>
+            <p style="color:var(--text-muted);font-size:0.95rem;">
+              নিভিয়ার ক্লাসিক মন্তব্য: "দিল্লির লাড্ডু 😆 খাইলেও পস্তাবে না খাইলেও পস্তাবে 😆"। আবদুরের সংক্ষিপ্ত উত্তর: "Yes yes!"
+            </p>
+            <button class="btn btn-sm btn-ghost" onclick="openLightboxById('chat-340')" style="align-self:flex-start;">
+              🔍 বিস্তারিত ও কমেন্ট
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       EXAM HALL COMEDY & INTERACTIVE QUIZ SECTION
+       ========================================================================== -->
+  <section class="exam-section" id="exam">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" style="background:rgba(255,71,126,0.15);color:var(--primary);">📝 Exam Hall Chronicles</span>
+        <h2 class="section-title">পরীক্ষার হল নাকি যুদ্ধের ময়দান? 💀</h2>
+        <p class="section-desc">
+          "প্রশ্ন দেখে আত্মার সঙ্গে যোগাযোগ বিচ্ছিন্ন! উত্তর জানা নেই, কিন্তু আত্মবিশ্বাস ১০০%!"
+        </p>
+      </div>
+
+      <!-- Exam Grid Showcase -->
+      <div class="gallery-grid">
+        <!-- Photo 323 Highlight -->
+        <article class="memory-card">
+          <div class="card-media" onclick="openLightboxById('photo-323')">
+            <span class="card-badge badge-crimson">💀 আত্মবিশ্বাস ০%</span>
+            <img src="image/6071015433898235323.jpg" alt="পরীক্ষার প্রশ্ন দেখে স্তম্ভিত">
+          </div>
+          <div class="speech-bubble">
+            "এই চেহারা দেখে মনে হচ্ছে জীবনের সব হিসাব নিকাশ সমাপ্ত!"
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">প্রশ্ন দেখে আত্মার সাথে যোগাযোগ বিচ্ছিন্ন!</h3>
+            <p class="card-desc">
+              যখন প্রশ্নের প্রথম লাইন দেখে মনে হয় আপনি প্রাণীবিজ্ঞানের ছাত্র না, আপনি নাসার রকেট সায়েন্সের ভাইভাতে বসে আছেন!
+            </p>
+            <button class="btn btn-sm btn-ghost" onclick="openLightboxById('photo-323')">
+              🔍 ফুলস্ক্রিনে দেখুন
+            </button>
+          </div>
+        </article>
+
+        <!-- Photo 321 Highlight -->
+        <article class="memory-card">
+          <div class="card-media" onclick="openLightboxById('photo-321')">
+            <span class="card-badge badge-gold">👑 ফ্রন্ট রো সেলফি</span>
+            <img src="image/6071015433898235321.jpg" alt="পরীক্ষার হলে সেলফি">
+          </div>
+          <div class="speech-bubble">
+            "স্যার খাতা দেখছেন, আর আমরা ভবিষ্যত মেমোরিজ বানাচ্ছি!"
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">পরীক্ষার হলে সেলফি বিসিএস ক্যাডার!</h3>
+            <p class="card-desc">
+              পরীক্ষা হবে মাত্র ৩ ঘন্টা, কিন্তু এই মিষ্টি হাসির সেলফি বেঁচে থাকবে অনন্তকাল!
+            </p>
+            <button class="btn btn-sm btn-ghost" onclick="openLightboxById('photo-321')">
+              🔍 ফুলস্ক্রিনে দেখুন
+            </button>
+          </div>
+        </article>
+
+        <!-- Photo 326 Highlight -->
+        <article class="memory-card">
+          <div class="card-media" onclick="openLightboxById('photo-326')">
+            <span class="card-badge badge-purple">🏛️ ঐতিহাসিক যুদ্ধক্ষেত্র</span>
+            <img src="image/6071015433898235326.jpg" alt="পরীক্ষার হলের দৃশ্য">
+          </div>
+          <div class="speech-bubble">
+            "দেয়ালে কাগজের মাছগুলোও অবাক হয়ে দেখছে আমাদের পাগলামি!"
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">আন্তর্জাতিক নীরবতা সম্মেলন</h3>
+            <p class="card-desc">
+              সবাই খুব গভীর মনোযোগে লিখছে—তবে প্রশ্নপত্রের উত্তর নাকি মনে মনে প্রিয় গানের লিরিক্স তা আল্লাহই ভালো জানেন!
+            </p>
+            <button class="btn btn-sm btn-ghost" onclick="openLightboxById('photo-326')">
+              🔍 ফুলস্ক্রিনে দেখুন
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Interactive Exam Personality Quiz -->
+      <div class="exam-quiz-card">
+        <div class="quiz-header">
+          <span style="font-size:2.2rem;">🧠</span>
+          <h3 style="font-size:1.8rem;margin-top:0.5rem;">মজার কুইজ: পরীক্ষার হলে তুমি কোন প্রজাতির ছাত্র?</h3>
+          <p style="color:var(--text-muted);font-size:1rem;">নিচের প্রশ্নগুলোর উত্তর দাও আর জেনে নাও তোমার আসল পরীক্ষার অবতার!</p>
+        </div>
+
+        <div id="quiz-question-box">
+          <!-- Quiz injected via JS -->
+        </div>
+
+        <div id="quiz-result-box" class="quiz-result-box">
+          <!-- Result injected via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       RANDOM FUN FEATURES & INTERACTIVE WIDGETS
+       ========================================================================== -->
+  <section class="fun-widgets-section" id="fun-features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" style="background:rgba(255,183,3,0.2);color:#b7791f;">⚡ Comedy Features</span>
+        <h2 class="section-title">হাসির স্পেশাল জোন ও র‍্যান্ডম গেম</h2>
+        <p class="section-desc">
+          ক্লান্তি দূর করতে এক ক্লিকেই আবিষ্কার করুন আমাদের ব্যাচের সবচেয়ে মজার স্মৃতিগুলো!
+        </p>
+      </div>
+
+      <div class="fun-grid">
+        <!-- Surprise Me Widget -->
+        <div class="fun-widget">
+          <span class="widget-icon">🎁</span>
+          <h3 class="widget-title">Surprise Me!</h3>
+          <p class="widget-desc">যেকোনো একটি অপ্রত্যাশিত পাগলামির ছবি ও ক্যাপশন নিয়ে হাজির হবে বিশেষ চমক!</p>
+          <button id="surprise-me-btn" class="btn btn-primary btn-sm" type="button">
+            🎉 আমাকে চমকে দাও
+          </button>
+        </div>
+
+        <!-- Random Chat Widget -->
+        <div class="fun-widget">
+          <span class="widget-icon">💬</span>
+          <h3 class="widget-title">Random Chat</h3>
+          <p class="widget-desc">আমাদের মেসেঞ্জার চ্যাট বক্সের কোনো এক অজানা মুহূর্তের স্ক্রিনশট দেখুন!</p>
+          <button id="random-chat-btn" class="btn btn-accent btn-sm" type="button">
+            📱 র‍্যান্ডম চ্যাট দেখাও
+          </button>
+        </div>
+
+        <!-- Funniest Moments Filter Shortcut -->
+        <div class="fun-widget">
+          <span class="widget-icon">👑</span>
+          <h3 class="widget-title">Top Funniest</h3>
+          <p class="widget-desc">ব্যাচের সবচেয়ে বেশি রিঅ্যাকশন পাওয়া সেরা হাসির মুহূর্তগুলো এক ক্লিকে ফিল্টার করুন!</p>
+          <button class="btn btn-secondary btn-sm" type="button" onclick="document.querySelector('[data-filter=legendary]').click(); window.location.href='#gallery';">
+            🔥 সেরা মুহূর্তগুলো দেখাও
+          </button>
+        </div>
+
+        <!-- Random Bengali Quote Spotlight -->
+        <div class="fun-widget quote-card" id="quote-widget">
+          <span class="widget-icon">📜</span>
+          <h3 class="widget-title">প্রাণিবিদ্যা দর্শনের অমর বাণী</h3>
+          <p class="quote-text" id="quote-text">
+            "পরীক্ষার হলে সবাই ব্যস্ত, শুধু চিন্তায় ব্যস্ত প্রশ্নপত্র!"
+          </p>
+          <span class="quote-author" id="quote-author">— লাস্ট বেঞ্চার ফিলোসফি</span>
+          <button id="next-quote-btn" class="btn btn-ghost btn-sm" type="button" style="margin-top:0.5rem;">
+            🔄 আরেকটি বাণী শুনুন
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ABOUT OUR PAGLAMI
+       ========================================================================== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-card">
+        <div class="about-story">
+          <span class="section-tag" style="align-self:flex-start;">❤️ Our Story</span>
+          <h2 style="font-size:2rem;color:var(--text-main);">পড়াশোনা শেষ হবে, কিন্তু বন্ধুত্ব চিরন্তন!</h2>
+          <p>
+            আমরা প্রাণিবিদ্যা মাস্টার্স ব্যাচের একদল স্বপ্নবাজ পাগল। ক্লাস করেছি, ল্যাব করেছি, প্র্যাকটিক্যাল করেছি, আর তার মাঝে সবচেয়ে বেশি যেটা করেছি—তা হলো <strong>হাসাহাসি ও নির্মল আড্ডা!</strong>
+          </p>
+          <div class="story-highlight-box">
+            "এই ওয়েবসাইটটি কোনো গতানুগতিক সাইট নয়; এটি আমাদের সেই দিনগুলোর এক ডিজিটাল অ্যালবাম, যা ১০ বছর পরেও আমাদের মুখে হাসি এনে দেবে!"
+          </div>
+          <p>
+            আর হ্যাঁ, এই ওয়েবসাইটের পেছনে রয়েছে সেই ঐতিহাসিক গ্রুপ চ্যাট—যেখানে ফাতেমার কাঠের চেয়ারের তাগিদ আর সাব্বিরের "লিংক কই?" এর জবাবে জোবায়েরের করা সেই প্রতিশ্রুতি: <strong>'Coming soon!'</strong> আজ তা বাস্তবে রূপ নিল!
+          </p>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-item">
+            <div class="stat-number">১৭+</div>
+            <div class="stat-label">আসল হাসির মুহূর্ত</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">১০০%</div>
+            <div class="stat-label">খাঁটি বন্ধুত্বের প্রমাণ</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">০%</div>
+            <div class="stat-label">পরীক্ষার টেনশন</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">∞</div>
+            <div class="stat-label">আজীবন হাসির রসদ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div style="font-size:2.8rem;animation:bounce 2s infinite;">😂</div>
+      <p class="footer-quote">
+        "পড়াশোনা শেষ হবে, কিন্তু এই পাগলামি কোনোদিন শেষ হবে না! 😂"
+      </p>
+      <p class="footer-note">
+        প্রাণিবিদ্যা মাস্টার্স ব্যাচের সমস্ত বন্ধুদের প্রতি গভীর ভালোবাসা ও শ্রদ্ধায় নির্মিত।
+      </p>
+
+      <ul class="footer-links">
+        <li><a href="#home" class="footer-link">হোম</a></li>
+        <li><a href="#gallery" class="footer-link">গ্যালারি</a></li>
+        <li><a href="#chats" class="footer-link">মেসেঞ্জার চ্যাট</a></li>
+        <li><a href="#exam" class="footer-link">পরীক্ষার কমেডি</a></li>
+        <li><a href="#fun-features" class="footer-link">ফান জোন</a></li>
+      </ul>
+
+      <div class="footer-copyright">
+        © ২০২৬ Funny Memories — দ্য হল অব লেজেন্ডারি মোমেন্টস! | চিফ লিংক আর্কিটেক্ট: <strong>Md. Jobayel Sarker</strong> 🚀
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODAL: FULLSCREEN LIGHTBOX & COMMENTS
+       ========================================================================== -->
+  <div class="modal-overlay" id="lightbox-modal">
+    <div class="lightbox-modal">
+      <button class="modal-close-btn" onclick="closeLightbox()" aria-label="বন্ধ করুন">✕</button>
+      
+      <!-- Media Area with navigation buttons -->
+      <div class="lightbox-media">
+        <button class="lightbox-nav-btn nav-prev" onclick="prevLightboxItem()" aria-label="পূর্ববর্তী ছবি">❮</button>
+        <img id="lb-img" src="" alt="ছবি">
+        <button class="lightbox-nav-btn nav-next" onclick="nextLightboxItem()" aria-label="পরবর্তী ছবি">❯</button>
+      </div>
+
+      <!-- Details & Comment Thread -->
+      <div class="lightbox-sidebar">
+        <div>
+          <span id="lb-badge" class="card-badge">ব্যাজ</span>
+          <h2 id="lb-title" style="font-size:1.5rem;margin-top:0.75rem;color:var(--text-main);">শিরোনাম</h2>
+        </div>
+
+        <div class="speech-bubble" id="lb-speech-bubble" style="margin:0;">
+          ডায়ালগ
+        </div>
+
+        <div>
+          <p id="lb-caption" style="font-weight:700;color:var(--primary);font-size:1.1rem;margin-bottom:0.5rem;">ক্যাপশন</p>
+          <p id="lb-desc" style="color:var(--text-muted);font-size:0.95rem;line-height:1.6;">বর্ণনা</p>
+        </div>
+
+        <!-- Comments Area -->
+        <div class="comment-section-box">
+          <h4 style="font-size:1.1rem;display:flex;align-items:center;justify-content:space-between;">
+            <span>💬 বন্ধুদের মন্তব্য</span>
+            <span style="font-size:0.8rem;font-weight:normal;color:var(--text-muted);">(লোকাল স্টোরেজ)</span>
+          </h4>
+
+          <div class="comments-list" id="lb-comments-list">
+            <!-- Injected via JS -->
+          </div>
+
+          <!-- Add Comment Form -->
+          <form class="comment-input-area" onsubmit="handleAddComment(event)">
+            <input type="hidden" id="comment-item-id">
+            <input type="hidden" id="comment-emoji" value="😂">
+            
+            <input type="text" id="comment-name" placeholder="তোমার নাম / ডাকনাম লিখো..." maxlength="30" required>
+            <textarea id="comment-text" rows="2" placeholder="মজার কোনো কমেন্ট লিখুন..." required></textarea>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;margin-top:0.25rem;">
+              <div class="emoji-picker">
+                <button type="button" class="emoji-btn" onclick="selectEmoji('😂')">😂</button>
+                <button type="button" class="emoji-btn" onclick="selectEmoji('🤣')">🤣</button>
+                <button type="button" class="emoji-btn" onclick="selectEmoji('😆')">😆</button>
+                <button type="button" class="emoji-btn" onclick="selectEmoji('🪑')">🪑</button>
+                <button type="button" class="emoji-btn" onclick="selectEmoji('🔥')">🔥</button>
+              </div>
+              <button type="submit" class="btn btn-sm btn-primary">
+                পাঠিয়ে দাও 🚀
+              </button>
+            </div>
+            <span style="font-size:0.75rem;color:var(--text-muted);margin-top:0.25rem;">
+              * মন্তব্যটি সরাসরি আপনার ব্রাউজারে সংরক্ষিত থাকবে।
+            </span>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL: SURPRISE ME MODAL
+       ========================================================================== -->
+  <div class="modal-overlay" id="surprise-modal">
+    <div class="surprise-content">
+      <button class="modal-close-btn" onclick="closeSurpriseModal()" aria-label="বন্ধ করুন">✕</button>
+      <span style="font-size:3rem;">🎉</span>
+      <h3 id="surprise-title" style="font-size:1.6rem;color:var(--primary);">চমকপ্রদ মুহূর্ত!</h3>
+      
+      <div class="surprise-img-frame">
+        <img id="surprise-img" src="" alt="সারপ্রাইজ ছবি">
+      </div>
+
+      <p id="surprise-caption" style="font-size:1.15rem;font-weight:700;color:var(--text-main);">ক্যাপশন</p>
+      <p id="surprise-desc" style="font-size:0.95rem;color:var(--text-muted);">বর্ণনা</p>
+
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;justify-content:center;">
+        <button id="surprise-view-detail" class="btn btn-primary btn-sm">
+          🔍 ফুলস্ক্রিন ও কমেন্ট দেখুন
+        </button>
+        <button class="btn btn-secondary btn-sm" onclick="triggerSurprise('any')">
+          🔄 আরেকটি চমক দেখাও
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="memories-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
